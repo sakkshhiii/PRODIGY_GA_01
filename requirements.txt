@@ -1,0 +1,9 @@
+transformers
+torch
+datasets
+accelerate
+streamlit
+pandas
+numpy
+tqdm
+sentencepiece
